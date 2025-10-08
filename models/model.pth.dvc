@@ -1,5 +1,0 @@
-outs:
-- md5: 3fc07dda1021df1a592d6820dabef947
-  size: 44797323
-  hash: md5
-  path: model.pth
